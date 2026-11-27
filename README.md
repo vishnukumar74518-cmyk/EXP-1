@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Vishnu Kumar V | **Reg. No.:** | 26017231 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 27-11-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
