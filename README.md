@@ -54,13 +54,13 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/b4d508f5a1a57e7f3e9f3eed887c988e8c6887a6/Screenshot%202026-10-09%20160708.png)
+
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/40dac39735343f05e5da214ee17811f4cecb972f/Screenshot%202026-11-29%20233532.png)
+
 
 **Figure 2:** KCL verification circuit
 
@@ -70,13 +70,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/b4d508f5a1a57e7f3e9f3eed887c988e8c6887a6/Screenshot%202026-10-09%20160708.png)
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
+![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/40dac39735343f05e5da214ee17811f4cecb972f/Screenshot%202026-11-29%20233532.png)
+
 
 **Figure 4:** Proteus simulation of KCL circuit
 
