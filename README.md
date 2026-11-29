@@ -109,6 +109,7 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 ![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/9d78d252ed6b7aefbf45a3141225fa36a5d82121/WhatsApp%20Image%202026-11-29%20at%2011.30.49%20PM.jpeg)
 ![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/8d7cbb0c91c0d752bf0d3536a2053e369a23e1ea/WhatsApp%20Image%202026-1129%20at%2011.30.49%20PM%20(1).jpeg)
 
+
 **Figure 5:** KVL calculation
 
 ### B. KCL
