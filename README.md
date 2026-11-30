@@ -118,6 +118,7 @@ According to KCL, **It = I1 + I2 + I3**.
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
 ![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/e3a68bff1d4b4b3b7aa839fd302a2b4174ea8ea0/WhatsApp%20Image%202026-11-29%20at%2011.30.49%20PM%20(2).jpeg)
+![image](https://github.com/vishnukumar74518-cmyk/EXP-1/blob/eccf8a68d3889e021ead08f69fb828cca6a90177/WhatsApp%20Image%202026-11-29%20at%2011.30.49%20PM%20(2).jpeg)
 
 **Figure 6:** KCL calculation
 
